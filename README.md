@@ -153,3 +153,8 @@ cmake --build build/x86_64
 
 Result: a freshly compiled `MinecraftNative.dll` in the `build` folder you
 created yourself.
+
+
+## Injeting
+
+Just launch vanilla minecraft > use process hacker > right click on javaw.exe > miscellaneous > Inject DLL > Select your .dll click open and there you go
