@@ -1,3 +1,7 @@
+### Injeting
+
+Just launch minecraft 1.8.9 > use process hacker or other injector you like > right click on javaw.exe > miscellaneous > Inject DLL > Select your .dll click open and there you go
+
 # Building MinecraftNative.dll from source
 
 This is a native C++ library (a Windows DLL) for Minecraft 1.8.9.
@@ -153,8 +157,3 @@ cmake --build build/x86_64
 
 Result: a freshly compiled `MinecraftNative.dll` in the `build` folder you
 created yourself.
-
-
-## Injeting
-
-Just launch vanilla minecraft > use process hacker > right click on javaw.exe > miscellaneous > Inject DLL > Select your .dll click open and there you go
