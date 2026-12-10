@@ -1,4 +1,4 @@
-### Injeting
+# Injeting
 
 Just launch minecraft 1.8.9 > use process hacker or other injector you like > right click on javaw.exe > miscellaneous > Inject DLL > Select your .dll click open and there you go
 
